@@ -1,0 +1,19 @@
+[gd_scene load_steps=2 format=3 uid="uid://m068ri5tbpq1"]
+
+[ext_resource type="Texture2D" uid="uid://cmsjsvsslq27d" path="res://resources/AISES Adventure Map 1 V2.png" id="1_8tcen"]
+
+[node name="Node2D" type="Node2D"]
+metadata/_edit_horizontal_guides_ = [451.0]
+
+[node name="AisesAdventureMap1V2" type="Sprite2D" parent="."]
+position = Vector2(141, 308)
+scale = Vector2(0.0342062, 0.068152)
+texture = ExtResource("1_8tcen")
+
+[node name="TextureButton" type="TextureButton" parent="."]
+texture_filter = 4
+use_parent_material = true
+offset_left = 8.0
+offset_top = 18.0
+offset_right = 167.0
+offset_bottom = 141.0

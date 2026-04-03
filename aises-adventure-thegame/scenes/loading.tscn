@@ -1,0 +1,39 @@
+[gd_scene load_steps=2 format=3 uid="uid://cx5rl7sibmseu"]
+
+[ext_resource type="Script" uid="uid://d6gxumcr41ys" path="res://scripts/SceneChanger.cs" id="1_gws7u"]
+
+[node name="LoadingScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_gws7u")
+
+[node name="Label" type="Label" parent="."]
+custom_minimum_size = Vector2(200, 25)
+layout_mode = 2
+offset_left = 39.0
+offset_top = 196.0
+offset_right = 239.0
+offset_bottom = 222.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Loading"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ProgressBar" type="ProgressBar" parent="CenterContainer"]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+rounded = true

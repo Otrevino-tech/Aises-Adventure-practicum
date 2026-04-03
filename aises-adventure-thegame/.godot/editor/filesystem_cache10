@@ -1,0 +1,75 @@
+63f7b34db8d8cdea90c76aacccf841ec
+::res://::1775185232
+icon.svg::CompressedTexture2D::9170729528269587398::1775099564::1775099570::1::::<><><>0<>0<>4316268a0ca0650b79f6b4771702309c<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+::res://music/::1775191236
+Bank Theme (2).wav::AudioStreamWAV::4185227478070663867::1775107985::1775191283::1::::<><><>0<>0<>381d72657c828cdb0e6495485bcc7e3a<>res://.godot/imported/Bank Theme (2).wav-b3d295bd95dfd7f2a79a594230674aa1.sample::
+Casino (1).wav::AudioStreamWAV::1708771257692115287::1775107985::1775191284::1::::<><><>0<>0<>c7550b755cf3d3f4f5bc589e4fa92fda<>res://.godot/imported/Casino (1).wav-754cc22a477db066401ccebdb64fb940.sample::
+Idle (1).wav::AudioStreamWAV::3643106626305692173::1775107985::1775191283::1::::<><><>0<>0<>d182d1e53eb5eeb4cbce62dd74518a01<>res://.godot/imported/Idle (1).wav-cdc4ff30a98788afaba43cbbf1fe7a50.sample::
+Idle Enviornment (1).wav::AudioStreamWAV::5383657636204881464::1775107985::1775191283::1::::<><><>0<>0<>96bf4dac4dd7e9e2ed51109f599df634<>res://.godot/imported/Idle Enviornment (1).wav-1e01745a1a7e2426f366480d41719bfc.sample::
+Idle Instruments only (2).wav::AudioStreamWAV::3123501169697222488::1775107985::1775191283::1::::<><><>0<>0<>9872cd9ccbbcfbbe80a4de2a99abe2a5<>res://.godot/imported/Idle Instruments only (2).wav-341f96ac8ef33897a5c67af19c1f94f0.sample::
+Jazz Shop Theme.wav::AudioStreamWAV::2034757870766098800::1775107985::1775191283::1::::<><><>0<>0<>f84101e6ed1ee8bda6dc5689e8fd5b19<>res://.godot/imported/Jazz Shop Theme.wav-cc77b33c9b6c94d081a41eb9f9ba1276.sample::
+Loading Theme 1 (1).wav::AudioStreamWAV::4762427427660351906::1775107985::1775191283::1::::<><><>0<>0<>ab79f2ab0c80977f58c5265c075db70b<>res://.godot/imported/Loading Theme 1 (1).wav-10c5af4a292853984d11f6d28dbd0a3f.sample::
+Main Theme (1).wav::AudioStreamWAV::2729218671530546063::1775107985::1775191283::1::::<><><>0<>0<>770ae03d6325b982f01d5145de2b8e43<>res://.godot/imported/Main Theme (1).wav-9ccac1ff7af3aad2773491efaa580449.sample::
+Rizzy Cuts.wav::AudioStreamWAV::8344423270677051845::1775107985::1775191283::1::::<><><>0<>0<>ae476e0de8b4ba6a24296201743c9eec<>res://.godot/imported/Rizzy Cuts.wav-e3e509fe9b2eec97e3a7ce75cb99d0db.sample::
+Shop Theme 1 (1).wav::AudioStreamWAV::8047091112971459860::1775107985::1775191283::1::::<><><>0<>0<>44ce355cb0000fc536463d1dda65bfc8<>res://.godot/imported/Shop Theme 1 (1).wav-1ca5165776801fe3cd35848727c3457e.sample::
+Vermillion Theme (2).wav::AudioStreamWAV::6805919250679595413::1775107985::1775191283::1::::<><><>0<>0<>2c1870d3100b943debee6a07dfb8c7a2<>res://.godot/imported/Vermillion Theme (2).wav-35abb856f916b0b0e84d22f9787d66aa.sample::
+::res://resources/::1775108056
+A Icon black.png::CompressedTexture2D::9062379946956027091::1775108021::1775108048::1::::<><><>0<>0<>46211390a3ada405c29b9450ed6d2650<>res://.godot/imported/A Icon black.png-aa64c672c127abafd49266c0c503207e.ctex::
+Adventure Box Label 8x10 (1)-1.png::CompressedTexture2D::1626106624600578728::1775108021::1775108048::1::::<><><>0<>0<>e3f4e64b5f0d8ea2dfd070e21b7eda19<>res://.godot/imported/Adventure Box Label 8x10 (1)-1.png-1b8034680ddf92eeb47e6ce2b0a4c570.ctex::
+AISES Adventure Map 1 V2.png::CompressedTexture2D::5652846019470883999::1775108022::1775108056::1::::<><><>0<>0<>a059bf6687d8e1aa45352cf46e6d2541<>res://.godot/imported/AISES Adventure Map 1 V2.png-e93e60340be26b6f0365bd071ab8dbcc.ctex::
+AISES-Icon.png::CompressedTexture2D::5524648928868127093::1775108021::1775108047::1::::<><><>0<>0<>93d2ac42ed645edaec49ca32000444d5<>res://.godot/imported/AISES-Icon.png-93d83d812419b3fd9649c1ba96c7a38b.ctex::
+AISES-Logo-White.png::CompressedTexture2D::5335702443653770445::1775108021::1775108048::1::::<><><>0<>0<>fff6fb667b937cb3b2f43b1a8747173e<>res://.godot/imported/AISES-Logo-White.png-281ba7a0240f5ea595332734b28e7242.ctex::
+AISES-Logo-White_cropped.PNG::CompressedTexture2D::620299613022773983::1775108021::1775108047::1::::<><><>0<>0<>a28af45448b2e53cb72bae520d57a138<>res://.godot/imported/AISES-Logo-White_cropped.PNG-3a9fd1d7a53470e57011ea98124336b2.ctex::
+back_arrow.png::CompressedTexture2D::4826388981521877751::1775108022::1775108047::1::::<><><>0<>0<>0278498fbd369f365549692125dd0f6e<>res://.godot/imported/back_arrow.png-d5ea0484974f0c4ef790c7a3ce668bc2.ctex::
+foxx_outline_glow.png::CompressedTexture2D::7301226203172800927::1775108022::1775108048::1::::<><><>0<>0<>b2e5b176fe917740f598588ee0e3c1d0<>res://.godot/imported/foxx_outline_glow.png-91f14cf57452c6fba7163db598ae44d6.ctex::
+Indigenous-Boy.png::CompressedTexture2D::5458508660920880617::1775108021::1775108047::1::::<><><>0<>0<>d3a71835d9b0dfdf1dc39940b786b6b2<>res://.godot/imported/Indigenous-Boy.png-11d36236b84753bf95b59b64ce232f68.ctex::
+Indigenous-Girl.png::CompressedTexture2D::5764745731006171940::1775108021::1775108047::1::::<><><>0<>0<>cee74c52be7c8ff336a84d158095ad07<>res://.godot/imported/Indigenous-Girl.png-8677e8f226dce5954c4838a8407a79d3.ctex::
+main_map.png::CompressedTexture2D::1738234625177576153::1775108021::1775108048::1::::<><><>0<>0<>1c5da73e7f9893b3c156d102e433d1d6<>res://.godot/imported/main_map.png-3e6208dcdaf26dfc5b36fcc859d71f3e.ctex::
+Native Financial Cents Logo.png::CompressedTexture2D::2177579916225402750::1775108021::1775108047::1::::<><><>0<>0<>0d75a881344478d86d864ba5434615ff<>res://.godot/imported/Native Financial Cents Logo.png-180430dc087c7aadd06d72f4c5f7f48c.ctex::
+pngtree-back-arrow-backward-direction-previous-png-image_5198415.png::CompressedTexture2D::8568927710930297898::1775108021::1775108047::1::::<><><>0<>0<>2be4d348bd796a74042a07ab1248bb8a<>res://.godot/imported/pngtree-back-arrow-backward-direction-previous-png-image_5198415.png-054435461a7d291db4346e3e38af0992.ctex::
+Scoring algorithm.jpeg::CompressedTexture2D::7063517460496282447::1775108022::1775108048::1::::<><><>0<>0<>127a4734db114f1385140adb29db5839<>res://.godot/imported/Scoring algorithm.jpeg-4cf33c4150bb5f77d3d4a19a28d7cc93.ctex::
+::res://resources/myriad-pro/::1775108047
+MYRIADPRO-BOLD.OTF::FontFile::2864590442271909991::1775108022::1775108047::1::::<><><>0<>0<>7ac2bcde34a9372c1b29497c65ed5876<>res://.godot/imported/MYRIADPRO-BOLD.OTF-f075e38964ccf29d2d6aef0a0b89509c.fontdata::
+MYRIADPRO-BOLDCOND.OTF::FontFile::1859986713295685474::1775108022::1775108047::1::::<><><>0<>0<>b380b11296a424deeb4cdc172b726423<>res://.godot/imported/MYRIADPRO-BOLDCOND.OTF-8b799228aa5d5487bbd51b10900b1df0.fontdata::
+MYRIADPRO-BOLDCONDIT.OTF::FontFile::6374238974644957666::1775108022::1775108047::1::::<><><>0<>0<>c787e10f3c9af198649c305435b97624<>res://.godot/imported/MYRIADPRO-BOLDCONDIT.OTF-99f98307449b5d27ba96801d62b32a83.fontdata::
+MYRIADPRO-BOLDIT.OTF::FontFile::6169041812992154033::1775108022::1775108047::1::::<><><>0<>0<>735ad11caec17a387a612dcd759a300e<>res://.godot/imported/MYRIADPRO-BOLDIT.OTF-121a331d23f164d2afa6fe34bcb62d90.fontdata::
+MYRIADPRO-COND.OTF::FontFile::5380974318097407626::1775108022::1775108047::1::::<><><>0<>0<>d9ab6d7c655d2bb238d5501520df1fd5<>res://.godot/imported/MYRIADPRO-COND.OTF-bf075c9a8e756d0ec0eefa24f96b4c9c.fontdata::
+MYRIADPRO-CONDIT.OTF::FontFile::2029893057240639813::1775108022::1775108047::1::::<><><>0<>0<>f00c12c030df37f9053fba05e4167e40<>res://.godot/imported/MYRIADPRO-CONDIT.OTF-708a22ce887926ac54b82dc6e91e379b.fontdata::
+MyriadPro-Light.otf::FontFile::2594793926673864211::1775108022::1775108047::1::::<><><>0<>0<>cd9637f5f5d6c4ff0b4cb135b4245eae<>res://.godot/imported/MyriadPro-Light.otf-071d89b422815cf2cadf9e4247e81888.fontdata::
+MYRIADPRO-REGULAR.OTF::FontFile::4182199014556073323::1775108022::1775108047::1::::<><><>0<>0<>1336eba0794b79d55e36ed91fde87193<>res://.godot/imported/MYRIADPRO-REGULAR.OTF-ad829f937d7a86ffff5ca6ba85ae42ff.fontdata::
+MYRIADPRO-SEMIBOLD.OTF::FontFile::2430194678134925290::1775108022::1775108047::1::::<><><>0<>0<>216a69457ee8ddc12a6a8a6643c31759<>res://.godot/imported/MYRIADPRO-SEMIBOLD.OTF-30f9fd5ed5ab54e11327ab30cd5300e1.fontdata::
+MYRIADPRO-SEMIBOLDIT.OTF::FontFile::9077126237610810845::1775108022::1775108047::1::::<><><>0<>0<>5b7e4840350bbca74883dd17f30474cb<>res://.godot/imported/MYRIADPRO-SEMIBOLDIT.OTF-eaf0c858d7d4217c0f2f14f65a50abea.fontdata::
+::res://scenes/::1775108047
+back_arrow.png::CompressedTexture2D::6498969012314102286::1775108011::1775108047::1::::<><><>0<>0<>7a8e7601589390bfc49a58bbd3ed9df6<>res://.godot/imported/back_arrow.png-715a8329ee560f4b2053ee110044e7fa.ctex::
+credits.tscn::PackedScene::2852497095911750766::1775108011::0::1::::<><><>0<>0<><>::
+database.tscn::PackedScene::3803224895332760159::1775108011::0::1::::<><><>0<>0<><>::uid://bqooe6we2lxxp::::res://scripts/Database.cs
+loading.tscn::PackedScene::6450169645211720404::1775108011::0::1::::<><><>0<>0<><>::uid://d6gxumcr41ys::::res://scripts/SceneChanger.cs
+main_menu.tscn::PackedScene::977014689827754675::1775108011::0::1::::<><><>0<>0<><>::uid://bdqbkey6cub1j::::res://scripts/mainmenu.cs<>uid://cx5rl7sibmseu::::res://scenes/loading.tscn<>uid://bc7642woru3br::::res://resources/myriad-pro/MyriadPro-Light.otf<>uid://i3qikcfoiyjn::::res://resources/AISES-Logo-White_cropped.PNG<>uid://ct5lhni15jwov::::res://resources/myriad-pro/MYRIADPRO-BOLDIT.OTF
+player.tscn::PackedScene::7586884200660384999::1775108011::0::1::::<><><>0<>0<><>::uid://bdqbkey6cub1j::::res://scripts/mainmenu.cs<>uid://n6jj3kvqbwfj::::res://scenes/main_menu.tscn
+profile.tscn::PackedScene::1276184022235892672::1775108011::0::1::::<><><>0<>0<><>::uid://cj1e3thfbqdor::::res://resources/Indigenous-Boy.png<>uid://ca56exto0i8b5::::res://scripts/Profile.cs<>uid://bavg7lxvcvp5k::::res://resources/myriad-pro/MYRIADPRO-SEMIBOLD.OTF<>uid://duc38trim158a::::res://resources/pngtree-back-arrow-backward-direction-previous-png-image_5198415.png<>uid://b0t5ha824qmch::::res://resources/myriad-pro/MYRIADPRO-REGULAR.OTF<>uid://be5db3fkbs0tc::::res://scenes/small_screens/scores.tscn<>uid://csft6hnqde4h1::::res://scenes/small_screens/player_stats.tscn<>uid://dy4cuej6nwwfu::::res://scenes/small_screens/awards.tscn<>uid://cfyekx8t7lqd5::::res://scenes/small_screens/in_game_settings.tscn<>uid://cu5gquch1v5ft::::res://scripts/Settings.cs
+settings.tscn::PackedScene::190459279606767429::1775108011::0::1::::<><><>0<>0<><>::uid://cu5gquch1v5ft::::res://scripts/Settings.cs<>uid://bg2vnej18cb7d::::res://resources/myriad-pro/MYRIADPRO-BOLD.OTF<>uid://b0t5ha824qmch::::res://resources/myriad-pro/MYRIADPRO-REGULAR.OTF<>uid://bg0n0djr7yfw1::::res://scripts/VolumeSetting.cs<>uid://duc38trim158a::::res://resources/pngtree-back-arrow-backward-direction-previous-png-image_5198415.png
+splash_screen.tscn::PackedScene::4203562844792381249::1775108011::0::1::::<><><>0<>0<><>::uid://6a3oncod0shq::::res://resources/Native Financial Cents Logo.png<>uid://ciawifc23rfpt::::res://resources/AISES-Logo-White.png<>uid://c823o1dbhbupu::::res://scripts/splashscreenanimator.cs<>uid://dca1em7cs05d0::::res://resources/foxx_outline_glow.png<>uid://1q8yedcgeofa::::res://resources/myriad-pro/MYRIADPRO-BOLDCOND.OTF
+town.tscn::PackedScene::895817632126403054::1775108011::0::1::::<><><>0<>0<><>::uid://cmsjsvsslq27d::::res://resources/AISES Adventure Map 1 V2.png
+transition.tscn::PackedScene::4982197966383897490::1775108011::0::1::::<><><>0<>0<><>::uid://c823o1dbhbupu::::res://scripts/splashscreenanimator.cs<>uid://ckygfp1bnb0ij::::res://resources/AISES-Icon.png
+tutorial.tscn::PackedScene::7692299177364510369::1775108011::0::1::::<><><>0<>0<><>::
+worksheet.tscn::PackedScene::4514238683729751520::1775108011::0::1::::<><><>0<>0<><>::
+::res://scenes/shops/::1775108027
+bank.tscn::PackedScene::1380855084834752932::1775108027::0::1::::<><><>0<>0<><>::
+casino.tscn::PackedScene::6916506979975493823::1775108027::0::1::::<><><>0<>0<><>::
+childcare.tscn::PackedScene::4313720307821975563::1775108027::0::1::::<><><>0<>0<><>::
+furniture.tscn::PackedScene::6614894245070983313::1775108027::0::1::::<><><>0<>0<><>::
+gas_station.tscn::PackedScene::5409972754335177651::1775108027::0::1::::<><><>0<>0<><>::
+groceries.tscn::PackedScene::4309600587341211627::1775108027::0::1::::<><><>0<>0<><>::
+hospital.tscn::PackedScene::5598258101736325678::1775108027::0::1::::<><><>0<>0<><>::
+mechanic.tscn::PackedScene::7363079616786282459::1775108027::0::1::::<><><>0<>0<><>::
+rezzycuts.tscn::PackedScene::7787275094097193475::1775108027::0::1::::<><><>0<>0<><>::
+taxes.tscn::PackedScene::6679834274135603764::1775108027::0::1::::<><><>0<>0<><>::
+utilities.tscn::PackedScene::8757360667695613661::1775108027::0::1::::<><><>0<>0<><>::
+vermillion.tscn::PackedScene::4195393935408228536::1775108027::0::1::::<><><>0<>0<><>::
+::res://scenes/small_screens/::1775108027
+awards.tscn::PackedScene::8903818628546845878::1775108027::0::1::::<><><>0<>0<><>::
+in_game_settings.tscn::PackedScene::5173592637505999292::1775108027::0::1::::<><><>0<>0<><>::
+player_stats.tscn::PackedScene::6047771812591773708::1775108027::0::1::::<><><>0<>0<><>::uid://b0t5ha824qmch::::res://resources/myriad-pro/MYRIADPRO-REGULAR.OTF<>uid://ca56exto0i8b5::::res://scripts/Profile.cs
+scores.tscn::PackedScene::2729292806473481868::1775108027::0::1::::<><><>0<>0<><>::
+::res://scripts/::1775108368
+card_data.txt::TextFile::-1::1775108045::0::1::::<><><>0<>0<><>::

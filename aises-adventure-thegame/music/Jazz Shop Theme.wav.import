@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://38wfutis0wou"
+path="res://.godot/imported/Jazz Shop Theme.wav-cc77b33c9b6c94d081a41eb9f9ba1276.sample"
+
+[deps]
+
+source_file="res://music/Jazz Shop Theme.wav"
+dest_files=["res://.godot/imported/Jazz Shop Theme.wav-cc77b33c9b6c94d081a41eb9f9ba1276.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

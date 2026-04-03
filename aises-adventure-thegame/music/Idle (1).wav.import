@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://br50o0s4b6b0p"
+path="res://.godot/imported/Idle (1).wav-cdc4ff30a98788afaba43cbbf1fe7a50.sample"
+
+[deps]
+
+source_file="res://music/Idle (1).wav"
+dest_files=["res://.godot/imported/Idle (1).wav-cdc4ff30a98788afaba43cbbf1fe7a50.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

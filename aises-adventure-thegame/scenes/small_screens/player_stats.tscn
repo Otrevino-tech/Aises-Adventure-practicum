@@ -1,0 +1,90 @@
+[gd_scene load_steps=3 format=3 uid="uid://csft6hnqde4h1"]
+
+[ext_resource type="FontFile" uid="uid://b0t5ha824qmch" path="res://resources/myriad-pro/MYRIADPRO-REGULAR.OTF" id="1_2hxjg"]
+[ext_resource type="Script" uid="uid://ca56exto0i8b5" path="res://scripts/Profile.cs" id="1_finfd"]
+
+[node name="Player Stats" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0
+offset_top = 33.0
+offset_bottom = -410.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_finfd")
+
+[node name="player_stats" type="VBoxContainer" parent="."]
+layout_mode = 0
+theme_override_constants/separation = 15
+
+[node name="Games played" type="HBoxContainer" parent="player_stats"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="player_stats/Games played"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_2hxjg")
+theme_override_font_sizes/font_size = 16
+text = "Games Played"
+
+[node name="val" type="Label" parent="player_stats/Games played"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_2hxjg")
+theme_override_font_sizes/font_size = 16
+
+[node name="Time Played" type="HBoxContainer" parent="player_stats"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="player_stats/Time Played"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_2hxjg")
+theme_override_font_sizes/font_size = 16
+text = "Time Played"
+
+[node name="val" type="Label" parent="player_stats/Time Played"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_2hxjg")
+theme_override_font_sizes/font_size = 16
+
+[node name="Best Score" type="HBoxContainer" parent="player_stats"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="player_stats/Best Score"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_2hxjg")
+theme_override_font_sizes/font_size = 16
+text = "HighScore"
+
+[node name="val" type="Label" parent="player_stats/Best Score"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_2hxjg")
+theme_override_font_sizes/font_size = 16
+
+[node name="Average Score" type="HBoxContainer" parent="player_stats"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="player_stats/Average Score"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_2hxjg")
+theme_override_font_sizes/font_size = 16
+text = "Average Score"
+
+[node name="val" type="Label" parent="player_stats/Average Score"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_2hxjg")
+theme_override_font_sizes/font_size = 16
+
+[node name="Awards" type="HBoxContainer" parent="player_stats"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="player_stats/Awards"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_2hxjg")
+theme_override_font_sizes/font_size = 16
+text = "Awards"
+
+[node name="val" type="Label" parent="player_stats/Awards"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_2hxjg")
+theme_override_font_sizes/font_size = 16

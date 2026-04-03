@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://dc5y30ow7a2i6"]
+
+[node name="mechanic" type="Node2D"]
+
+[node name="GridContainer" type="GridContainer" parent="."]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="GridContainer"]
+layout_mode = 2
+
+[node name="building_name" type="RichTextLabel" parent="GridContainer/HBoxContainer"]
+layout_mode = 2
+
+[node name="balance" type="RichTextLabel" parent="GridContainer/HBoxContainer"]
+layout_mode = 2
+
+[node name="teller_avatar" type="Sprite2D" parent="GridContainer"]
+
+[node name="VBoxContainer" type="VBoxContainer" parent="GridContainer"]
+layout_mode = 2
+
+[node name="RichTextLabel" type="RichTextLabel" parent="GridContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="interaction_button" type="Button" parent="GridContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="leave_button" type="TextureButton" parent="GridContainer"]
+layout_mode = 2

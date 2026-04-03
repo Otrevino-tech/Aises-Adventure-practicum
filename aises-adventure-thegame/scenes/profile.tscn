@@ -1,0 +1,156 @@
+[gd_scene load_steps=13 format=3 uid="uid://sggtgo6hyaya"]
+
+[ext_resource type="Texture2D" uid="uid://cj1e3thfbqdor" path="res://resources/Indigenous-Boy.png" id="1_casev"]
+[ext_resource type="Script" uid="uid://ca56exto0i8b5" path="res://scripts/Profile.cs" id="1_venaf"]
+[ext_resource type="FontFile" uid="uid://bavg7lxvcvp5k" path="res://resources/myriad-pro/MYRIADPRO-SEMIBOLD.OTF" id="3_xwsmc"]
+[ext_resource type="Texture2D" uid="uid://duc38trim158a" path="res://resources/pngtree-back-arrow-backward-direction-previous-png-image_5198415.png" id="4_0gt7x"]
+[ext_resource type="FontFile" uid="uid://b0t5ha824qmch" path="res://resources/myriad-pro/MYRIADPRO-REGULAR.OTF" id="4_bdkh4"]
+[ext_resource type="PackedScene" uid="uid://be5db3fkbs0tc" path="res://scenes/small_screens/scores.tscn" id="5_586xp"]
+[ext_resource type="PackedScene" uid="uid://csft6hnqde4h1" path="res://scenes/small_screens/player_stats.tscn" id="5_vdheq"]
+[ext_resource type="PackedScene" uid="uid://dy4cuej6nwwfu" path="res://scenes/small_screens/awards.tscn" id="6_w8678"]
+[ext_resource type="PackedScene" uid="uid://cfyekx8t7lqd5" path="res://scenes/small_screens/in_game_settings.tscn" id="7_q8k2w"]
+[ext_resource type="Script" uid="uid://cu5gquch1v5ft" path="res://scripts/Settings.cs" id="7_r6xyw"]
+
+[sub_resource type="Gradient" id="Gradient_h15x5"]
+interpolation_mode = 2
+interpolation_color_space = 1
+offsets = PackedFloat32Array(0.0382166, 0.407643, 0.929936)
+colors = PackedColorArray(0.12549, 0.6, 0.6, 1, 0.12549, 0.6, 0.760784, 1, 0.12549, 0.6, 0.6, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_pu4d4"]
+gradient = SubResource("Gradient_h15x5")
+use_hdr = true
+fill = 1
+fill_from = Vector2(1, 0)
+fill_to = Vector2(0, 0)
+
+[node name="profile" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_venaf")
+
+[node name="TextureRect2" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("GradientTexture2D_pu4d4")
+
+[node name="AspectRatioContainer" type="AspectRatioContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+stretch_mode = 3
+
+[node name="Sprite2D" type="Sprite2D" parent="AspectRatioContainer"]
+position = Vector2(137, 236)
+scale = Vector2(0.45, 0.441)
+texture = ExtResource("1_casev")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 227.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="TextureRect"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="TextureRect/ColorRect"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TabBar" type="TabBar" parent="TextureRect/ColorRect/VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_xwsmc")
+theme_override_font_sizes/font_size = 14
+current_tab = 0
+tab_alignment = 1
+clip_tabs = false
+tab_count = 4
+tab_0/title = "Player"
+tab_0/tooltip = "Player stats and General Information"
+tab_1/title = "Scores"
+tab_1/tooltip = "Shows total games and scores for games"
+tab_2/title = "Awards"
+tab_2/tooltip = "Click to show all awards"
+tab_3/title = "Settings"
+tab_3/tooltip = "User settings"
+script = ExtResource("1_venaf")
+
+[node name="Stats" parent="TextureRect/ColorRect/VBoxContainer/TabBar" instance=ExtResource("5_vdheq")]
+layout_mode = 2
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 0.0
+offset_top = 27.0
+offset_right = 278.0
+offset_bottom = 27.0
+
+[node name="Scores" parent="TextureRect/ColorRect/VBoxContainer/TabBar" instance=ExtResource("5_586xp")]
+layout_mode = 1
+
+[node name="Awards" parent="TextureRect/ColorRect/VBoxContainer/TabBar" instance=ExtResource("6_w8678")]
+layout_mode = 1
+
+[node name="inGameSettings" parent="TextureRect/ColorRect/VBoxContainer/TabBar" instance=ExtResource("7_q8k2w")]
+layout_mode = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -86.0
+offset_top = 5.0
+offset_right = -6.0
+offset_bottom = 45.0
+grow_horizontal = 0
+
+[node name="Label" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_bdkh4")
+theme_override_font_sizes/font_size = 14
+text = "Username: <USERNAME>"
+
+[node name="Label2" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_bdkh4")
+theme_override_font_sizes/font_size = 14
+text = "ID: "
+
+[node name="TextureButton" type="TextureButton" parent="."]
+layout_mode = 0
+offset_left = 14.0
+offset_top = 4.0
+offset_right = 394.0
+offset_bottom = 364.0
+scale = Vector2(0.12, 0.12)
+texture_normal = ExtResource("4_0gt7x")
+script = ExtResource("7_r6xyw")
+
+[connection signal="pressed" from="TextureButton" to="TextureButton" method="_go_back_cancel"]

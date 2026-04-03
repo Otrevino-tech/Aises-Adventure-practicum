@@ -1,0 +1,43 @@
+#text file for card data, acts like cv file 
+_brake_pad_go_bad: vehical, Uh oh! The brakes in your car go bad. Pay $200 to get them fixed.
+_lock_out: house,You lock yourself out of your house. Pay the locksmith $ 100 to unlock your door.
+_hail_storm: house, There is a hail storm in your area and your window breaks. Pay $100 to have it fixed.
+_refigerator_leak: house,Your refrigerator has a leak. Pay $300 to get it fixed. 
+_air_conditoner_break: house,Your air conditioning unit breaks. Pay $300 to get a new one.
+_flu_season: disease,It\'s flue season. Pay $100 for your copay at the doctor\'s office. 
+_home_security: house,Oh no! There have been a few break-ins in your neighborhood. Pay $200 for a home security system.  
+_sister_married: event,Your sister is getting married and you have to buy a wedding present. Pay $100 for silverware set.
+_international_call: phone,You make international calls and go over the data limit on your phone plan. Pay $100.
+_car_accident: car,You get into a car accident. Pay a $300 deductible.
+_summer_bbq: event,Summer is here and you want to host a neighborhood barbecue! Pay $300.
+_adopt_dog: event, You adopt a dog! Pay $300 for adoption cost, vaccinations, and food.
+_new_job_attire: clothes,You decide to update your business casual wear for your new job. Pay $100 for new clothes.
+_dinner_party: event,Its the holiday season and you are hosting a dinner part at your house. Pay $200 for food and decorations.
+_hosting_thanksgiving: event, Happy Thanksgiving! you are hosting the dinner at your house this year. Pay $200 for food.
+_food_drive: donate,There is a canned food drive happening at work Donate $100 worth of canned goods.
+_gym: fitness,Summer is around the corner and you want to get in shape. Pay $100 for a gym membership.
+_exhibit: event,You decide to see the new exhibit at the modern art museum. Pay $100 for ticket.
+_sisters_birthday: event, It is your sister\'s birthday! Pay $100 for her gift.
+_dinner_cleanup: event,You decide to have friends over for dinner and someone spills soda on your carpet. Pay $100 to have the carpet cleaned.
+_lose_house_keys: emergency,You lose your house keys. Pay $100 to change the locks and get new keys made.
+_sick_family_visit: emergency, You have to take an unexpected trip to visit a sick family member. Pay $400.
+_plan_birthday_party: event, It is your birthday! Pay $200 to plan a birthday party.
+_braces: health, You need braces. Pay $300.
+_out_of_gas: vehical, You run out of gas. Pay $100 for roadside assistance.
+_new_headshots: event, You need new professional headshots for your updated resume. Pay $100.
+_late_electric_bill: bills,Whoops! You forgot to pay your electricity bill. Pay $100 in late fees.
+_extra_groceries: event,Your cousin makes an unexpected visit. Pay $100 for extra groceries.
+_dropped_phone: event,Oh no! You drop your phone and crack the screen. Pay $200 to get the screen fixed.
+_home_invasion: emergency,Your house was broken into last night! Nothing was stolen but pay $100 to get your window fixed.
+_license_renewal: event,It is time to renew your driver\'s license. Pay $100.
+_moms_holiday_gift: event,Happy Holidays! You receive a gift from your mother. Add $100 to your account.
+_local_cash_giveaway: event,You win $100 in a local grocery store cash giveaway. Add $100 to your account.
+_raffle_gas_card: event,You win a raffle for a gas gift card. Add $100 into your account.
+_work_contest: event,You win a contest at work!, Add $100 to your account.
+_return_lost_dog: event,You find a lost dog in your neighborhood and receive a $100 reward for returning it to the owner.
+_good_tax_season: finances,It’s tax season and you receive your tax refund. Add $400 to your account.
+_survey: event, You are chosen to participate in a survey. Add $100 to your account.
+_return_lost_cat: event, You find a lost cat in your neighborhood and receive a $100 reward for returning it to the owner.
+_phone_mistake: finances,	You find a mistake in your favor on your phone bill statement. Add $100 into your account.
+_return_lost_wallet: event, You find a lost wallet and receive a reward. Add $100 to your account.
+-cousins_holiday_gift: event, Happy Holidays! You receive a gift from your cousin. Add $100 to your account.

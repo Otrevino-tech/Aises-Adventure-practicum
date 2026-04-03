@@ -1,0 +1,275 @@
+[gd_scene load_steps=9 format=3 uid="uid://cyi3paewklg4"]
+
+[ext_resource type="Script" uid="uid://cu5gquch1v5ft" path="res://scripts/Settings.cs" id="1_2qy6h"]
+[ext_resource type="FontFile" uid="uid://bg2vnej18cb7d" path="res://resources/myriad-pro/MYRIADPRO-BOLD.OTF" id="1_80lm8"]
+[ext_resource type="FontFile" uid="uid://b0t5ha824qmch" path="res://resources/myriad-pro/MYRIADPRO-REGULAR.OTF" id="2_1x4jn"]
+[ext_resource type="Script" uid="uid://bg0n0djr7yfw1" path="res://scripts/VolumeSetting.cs" id="3_wl3f7"]
+[ext_resource type="Texture2D" uid="uid://duc38trim158a" path="res://resources/pngtree-back-arrow-backward-direction-previous-png-image_5198415.png" id="4_52efs"]
+
+[sub_resource type="Gradient" id="Gradient_wyw63"]
+interpolation_mode = 2
+interpolation_color_space = 1
+offsets = PackedFloat32Array(0, 0.872611)
+colors = PackedColorArray(0.12549, 0.6, 0.6, 1, 0.12549, 0.6, 0.862745, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_t2t6i"]
+gradient = SubResource("Gradient_wyw63")
+use_hdr = true
+fill = 1
+fill_from = Vector2(1, 0)
+fill_to = Vector2(0, 0)
+
+[sub_resource type="Theme" id="Theme_jpa8s"]
+
+[node name="settings" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_2qy6h")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("GradientTexture2D_t2t6i")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 25
+
+[node name="Label" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_80lm8")
+text = "
+Settings
+
+"
+horizontal_alignment = 1
+clip_text = true
+uppercase = true
+
+[node name="TouchScreenButton" type="TouchScreenButton" parent="VBoxContainer/Label"]
+position = Vector2(21, 11)
+scale = Vector2(0.130556, 0.075)
+texture_normal = ExtResource("4_52efs")
+
+[node name="TextureButton" type="TextureButton" parent="VBoxContainer/Label"]
+layout_mode = 0
+offset_left = 24.0
+offset_top = 3.0
+offset_right = 64.0
+offset_bottom = 43.0
+
+[node name="allVolume2" type="HBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+script = ExtResource("3_wl3f7")
+busName = "All"
+
+[node name="bus_label" type="Label" parent="VBoxContainer/allVolume2"]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_fonts/font = ExtResource("2_1x4jn")
+text = "All"
+horizontal_alignment = 1
+
+[node name="vol_slider" type="HSlider" parent="VBoxContainer/allVolume2"]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 4
+focus_neighbor_right = NodePath("../bus_label")
+theme = SubResource("Theme_jpa8s")
+value = 50.0
+rounded = true
+
+[node name="vol_perc_label" type="Label" parent="VBoxContainer/allVolume2"]
+layout_mode = 2
+
+[node name="musicVolume" type="HBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+script = ExtResource("3_wl3f7")
+BusIndex = 1
+busName = "Music"
+
+[node name="bus_label" type="Label" parent="VBoxContainer/musicVolume"]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_fonts/font = ExtResource("2_1x4jn")
+text = "Music"
+horizontal_alignment = 1
+
+[node name="vol_slider" type="HSlider" parent="VBoxContainer/musicVolume"]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 4
+focus_neighbor_right = NodePath("../bus_label")
+theme = SubResource("Theme_jpa8s")
+value = 50.0
+rounded = true
+
+[node name="vol_perc_label" type="Label" parent="VBoxContainer/musicVolume"]
+layout_mode = 2
+
+[node name="Atmosphere" type="HBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+script = ExtResource("3_wl3f7")
+BusIndex = 2
+busName = "Atmosphere"
+
+[node name="bus_label" type="Label" parent="VBoxContainer/Atmosphere"]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_fonts/font = ExtResource("2_1x4jn")
+text = "All"
+horizontal_alignment = 1
+
+[node name="vol_slider" type="HSlider" parent="VBoxContainer/Atmosphere"]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 4
+focus_neighbor_right = NodePath("../bus_label")
+theme = SubResource("Theme_jpa8s")
+value = 50.0
+rounded = true
+
+[node name="vol_perc_label" type="Label" parent="VBoxContainer/Atmosphere"]
+layout_mode = 2
+
+[node name="soundVolume" type="HBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+script = ExtResource("3_wl3f7")
+BusIndex = 3
+busName = "Sounds"
+
+[node name="bus_label" type="Label" parent="VBoxContainer/soundVolume"]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_fonts/font = ExtResource("2_1x4jn")
+text = "Sounds"
+horizontal_alignment = 1
+
+[node name="vol_slider" type="HSlider" parent="VBoxContainer/soundVolume"]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+size_flags_horizontal = 10
+size_flags_vertical = 4
+focus_neighbor_right = NodePath("../bus_label")
+theme = SubResource("Theme_jpa8s")
+value = 50.0
+rounded = true
+
+[node name="vol_perc_label" type="Label" parent="VBoxContainer/soundVolume"]
+layout_mode = 2
+
+[node name="HSeparator" type="HSeparator" parent="VBoxContainer"]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/separation = 10
+
+[node name="Label" type="Label" parent="VBoxContainer/HBoxContainer4"]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_fonts/font = ExtResource("2_1x4jn")
+text = "Performance Mode "
+horizontal_alignment = 1
+
+[node name="HSlider" type="HSlider" parent="VBoxContainer/HBoxContainer4"]
+clip_contents = true
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 4
+max_value = 1.0
+rounded = true
+
+[node name="HSeparator2" type="HSeparator" parent="VBoxContainer"]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="HBoxContainer5" type="HBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/separation = 45
+
+[node name="Label" type="Label" parent="VBoxContainer/HBoxContainer5"]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_fonts/font = ExtResource("2_1x4jn")
+text = "Graphic Quality
+"
+horizontal_alignment = 1
+
+[node name="OptionButton" type="OptionButton" parent="VBoxContainer/HBoxContainer5"]
+layout_mode = 2
+item_count = 4
+popup/item_0/text = "Low"
+popup/item_0/id = 1
+popup/item_1/text = "Mid"
+popup/item_1/id = 1
+popup/item_2/text = "High"
+popup/item_2/id = 2
+popup/item_3/text = "Custom"
+popup/item_3/id = 5
+
+[node name="HBoxContainer6" type="HBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/separation = 8
+
+[node name="Label" type="Label" parent="VBoxContainer/HBoxContainer6"]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_fonts/font = ExtResource("2_1x4jn")
+text = "Texture Quality"
+horizontal_alignment = 1
+
+[node name="OptionButton" type="OptionButton" parent="VBoxContainer/HBoxContainer6"]
+layout_mode = 2
+item_count = 5
+popup/item_0/text = "Low"
+popup/item_0/id = 1
+popup/item_1/text = "Medium"
+popup/item_1/id = 1
+popup/item_2/text = "High"
+popup/item_2/id = 2
+popup/item_3/text = "Performance"
+popup/item_3/id = 3
+popup/item_4/text = "Beautiful"
+popup/item_4/id = 4
+
+[connection signal="pressed" from="VBoxContainer/Label/TouchScreenButton" to="." method="_go_back_cancel"]
+[connection signal="pressed" from="VBoxContainer/Label/TextureButton" to="." method="_go_back_cancel"]
+[connection signal="drag_ended" from="VBoxContainer/musicVolume/vol_slider" to="VBoxContainer/allVolume2" method="_volumeSlider_ValueChanged"]
+[connection signal="value_changed" from="VBoxContainer/HBoxContainer4/HSlider" to="." method="_performance_toggle"]
+[connection signal="item_selected" from="VBoxContainer/HBoxContainer5/OptionButton" to="." method="_overall_graphics_quality"]
+[connection signal="item_selected" from="VBoxContainer/HBoxContainer6/OptionButton" to="." method="_texture_quality"]

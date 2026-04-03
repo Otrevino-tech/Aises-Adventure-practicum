@@ -1,0 +1,142 @@
+[gd_scene load_steps=10 format=3 uid="uid://n6jj3kvqbwfj"]
+
+[ext_resource type="Script" uid="uid://bdqbkey6cub1j" path="res://scripts/mainmenu.cs" id="2_safke"]
+[ext_resource type="PackedScene" uid="uid://cx5rl7sibmseu" path="res://scenes/loading.tscn" id="3_1oict"]
+[ext_resource type="FontFile" uid="uid://bc7642woru3br" path="res://resources/myriad-pro/MyriadPro-Light.otf" id="3_o3nus"]
+[ext_resource type="Texture2D" uid="uid://i3qikcfoiyjn" path="res://resources/AISES-Logo-White_cropped.PNG" id="3_qjoo3"]
+[ext_resource type="FontFile" uid="uid://ct5lhni15jwov" path="res://resources/myriad-pro/MYRIADPRO-BOLDIT.OTF" id="4_c222d"]
+
+[sub_resource type="Gradient" id="Gradient_3nevo"]
+interpolation_mode = 2
+interpolation_color_space = 1
+offsets = PackedFloat32Array(0, 0.88535)
+colors = PackedColorArray(0.941176, 0.941176, 0.92549, 1, 0.12549, 0.6, 0.6, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_fw81w"]
+gradient = SubResource("Gradient_3nevo")
+use_hdr = true
+fill = 1
+fill_from = Vector2(1, 0)
+fill_to = Vector2(0, 0)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hll0i"]
+size = Vector2(159, 24)
+
+[sub_resource type="LabelSettings" id="LabelSettings_2bol2"]
+line_spacing = 2.0
+font = ExtResource("4_c222d")
+font_size = 25
+outline_size = 1
+outline_color = Color(0, 0, 0, 1)
+
+[node name="main_menu" type="Node2D"]
+clip_children = 2
+script = ExtResource("2_safke")
+
+[node name="LoadingScreen" parent="." instance=ExtResource("3_1oict")]
+script = null
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 279.0
+offset_bottom = 615.0
+
+[node name="TextureRect" type="TextureRect" parent="Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("GradientTexture2D_fw81w")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control"]
+clip_contents = true
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.229391
+anchor_top = 0.355346
+anchor_right = 0.799283
+anchor_bottom = 0.569182
+offset_bottom = 3.05176e-05
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_safke")
+metadata/_edit_use_anchors_ = true
+
+[node name="Start" type="Button" parent="Control/VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_o3nus")
+text = "New Game
+"
+
+[node name="TouchScreenButton" type="TouchScreenButton" parent="Control/VBoxContainer/Start"]
+position = Vector2(80, 12)
+shape = SubResource("RectangleShape2D_hll0i")
+
+[node name="Load" type="Button" parent="Control/VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_o3nus")
+text = "Load"
+
+[node name="TouchScreenButton2" type="TouchScreenButton" parent="Control/VBoxContainer/Load"]
+position = Vector2(80, 12)
+shape = SubResource("RectangleShape2D_hll0i")
+
+[node name="Settings" type="Button" parent="Control/VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_o3nus")
+text = "Settings"
+
+[node name="TouchScreenButton3" type="TouchScreenButton" parent="Control/VBoxContainer/Settings"]
+position = Vector2(80, 12)
+shape = SubResource("RectangleShape2D_hll0i")
+
+[node name="Credits" type="Button" parent="Control/VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_o3nus")
+text = "Credits"
+
+[node name="TouchScreenButton4" type="TouchScreenButton" parent="Control/VBoxContainer/Credits"]
+position = Vector2(80, 12)
+shape = SubResource("RectangleShape2D_hll0i")
+
+[node name="Profile" type="Button" parent="Control/VBoxContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_o3nus")
+text = "Profile"
+
+[node name="TouchScreenButton5" type="TouchScreenButton" parent="Control/VBoxContainer/Profile"]
+position = Vector2(81, 12)
+shape = SubResource("RectangleShape2D_hll0i")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+offset_left = 98.0
+offset_top = 104.0
+offset_right = 2018.0
+offset_bottom = 868.0
+scale = Vector2(0.045, 0.045)
+texture = ExtResource("3_qjoo3")
+
+[node name="Label" type="Label" parent="."]
+offset_left = 62.0
+offset_top = 140.0
+offset_right = 223.0
+offset_bottom = 160.0
+text = "ADVENTURE
+"
+label_settings = SubResource("LabelSettings_2bol2")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="Control/VBoxContainer/Start" to="Control/VBoxContainer" method="_on_start_pressed"]
+[connection signal="pressed" from="Control/VBoxContainer/Start/TouchScreenButton" to="Control/VBoxContainer" method="_on_start_pressed"]
+[connection signal="pressed" from="Control/VBoxContainer/Load" to="Control/VBoxContainer" method="_on_load_pressed"]
+[connection signal="pressed" from="Control/VBoxContainer/Load/TouchScreenButton2" to="Control/VBoxContainer" method="_on_load_pressed"]
+[connection signal="pressed" from="Control/VBoxContainer/Settings" to="Control/VBoxContainer" method="_on_settings_pressed"]
+[connection signal="pressed" from="Control/VBoxContainer/Settings/TouchScreenButton3" to="Control/VBoxContainer" method="_on_settings_pressed"]
+[connection signal="pressed" from="Control/VBoxContainer/Credits" to="Control/VBoxContainer" method="_on_credits_pressed"]
+[connection signal="pressed" from="Control/VBoxContainer/Credits/TouchScreenButton4" to="Control/VBoxContainer" method="_on_credits_pressed"]
+[connection signal="pressed" from="Control/VBoxContainer/Profile" to="Control/VBoxContainer" method="_on_profile_pressed"]
+[connection signal="pressed" from="Control/VBoxContainer/Profile/TouchScreenButton5" to="Control/VBoxContainer" method="_on_profile_pressed"]
